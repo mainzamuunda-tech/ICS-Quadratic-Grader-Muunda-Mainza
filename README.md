@@ -1,1 +1,1 @@
-# ICS-Quadratic-Grader-Muunda-Mainza
+# ICT-Quadratic-Grader-Muunda-Mainza
